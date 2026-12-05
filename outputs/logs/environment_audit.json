@@ -1,0 +1,24 @@
+{
+  "project_root": "D:\\GitHub\\domain-llm-cpt-qlora-helpdesk",
+  "python": "3.14.7",
+  "python_executable": "d:\\GitHub\\.bits_env\\Scripts\\python.exe",
+  "torch": "2.13.0+cpu",
+  "transformers": "5.14.1",
+  "datasets": "5.0.1",
+  "trl": "1.19.0",
+  "peft": "0.22.0",
+  "bitsandbytes": "0.50.2",
+  "hardware": {
+    "cuda_available": false,
+    "torch_version": "2.13.0+cpu"
+  },
+  "mps_available": false,
+  "device_backend": "cpu",
+  "selected_model": "HuggingFaceTB/SmolLM2-360M-Instruct",
+  "selected_tokenizer": "HuggingFaceTB/SmolLM2-360M-Instruct",
+  "context_length": 1024,
+  "bf16": false,
+  "fp16": false,
+  "free_disk_gb": 145.94,
+  "seed": 42
+}

@@ -1,0 +1,9 @@
+Project element,Definition
+Enterprise variant,Variant 5 — IT Helpdesk & Incident Resolution Bot
+Domain focus,Linux Server Operations and Incident Resolution
+Primary users,"Helpdesk engineers, Linux administrators, DevOps teams, and trainees"
+Business problem,"Slow, inconsistent lookup across large Linux manuals"
+CPT objective,Improve Linux-domain language modelling
+QLoRA objective,Improve direct and structured instruction following
+Question types,"Factual, procedural, comparative, diagnostic"
+Safety boundary,Decision support only; no automatic production changes
