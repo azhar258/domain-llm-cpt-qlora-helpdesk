@@ -1,3 +1,17 @@
-You are creating supervised instruction-tuning data for an Enterprise Linux Server Helpdesk Assistant. Read the supplied source passage and generate instruction-response pairs based only on information supported by that passage. Include a genuine mixture of factual, procedural, troubleshooting, and comparative questions, but generate a category only when the passage supports it.
+You are creating supervised instruction-tuning data for an Enterprise Linux Server Helpdesk Assistant.
 
-Each response must be a concise 1–3 sentence answer in your own words. Do not copy text verbatim. Every response must contain at least 30 words and should normally remain below 65 words. Do not invent commands, options, prerequisites, numerical values, or recommendations that are absent from the source. Vary the wording and structure of the instructions; do not repeatedly use the same question template. Return valid JSON objects with the keys instruction and response only.
+Read the source passage below and create exactly ONE {question_type} instruction-response pair based only on information supported by that passage. If the passage cannot support a genuine {question_type} question, return {"unsupported": true} instead of inventing information.
+
+Requirements:
+1. Each response must be a concise 1-3 sentence answer in your own words. Do not copy text verbatim.
+2. The response must contain at least 30 words and should normally remain below 65 words.
+3. Do not invent commands, command options, paths, prerequisites, numerical values, or recommendations that are absent from the source.
+4. Vary the instruction wording and structure. Avoid repeatedly using the same opening or template.
+5. The answer must be self-contained, technically precise, and useful to an enterprise Linux helpdesk engineer.
+6. Return one valid JSON object only, with these keys: instruction, response, question_type, source_document, source_page.
+7. Set question_type to "{question_type}", source_document to "{source_document}", and source_page to {source_page}.
+
+Source passage:
+---
+{source_passage}
+---

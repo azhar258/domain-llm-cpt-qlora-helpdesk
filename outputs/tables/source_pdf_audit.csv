@@ -1,0 +1,4 @@
+document_id,pdf_filename,title,publisher,file_exists,file_size_mb,pdf_pages,extractable_text_pages,low_text_pages,extractable_page_ratio,sha256,encrypted,metadata_complete,audit_status,audit_notes,exact_file_duplicate
+DOC001,rhel9_basic_system_settings.pdf,Rhel9 Basic System Settings,,True,0.99,116,114,2,0.9828,c3c999c420ece917a9eda6822b3f87408ad668d563fa096ebb9bdcfca414ec2e,False,False,REVIEW_METADATA,Complete the blank source-manifest metadata fields.,False
+DOC002,rhel9_dnf_software_management.pdf,Rhel9 Dnf Software Management,,True,0.29,48,46,2,0.9583,3fa468bd41c1336bfe24c1a904fa52d96b4e6914818efa52da970b5a2bb5e04f,False,False,REVIEW_METADATA,Complete the blank source-manifest metadata fields.,False
+DOC003,rhel9_system_performance.pdf,Rhel9 System Performance,,True,4.34,369,368,1,0.9973,e886ea58e8bad6407585d0e8c46fd4129255f89027d0d6f7300f26e4a16d927b,False,False,REVIEW_METADATA,Complete the blank source-manifest metadata fields.,False

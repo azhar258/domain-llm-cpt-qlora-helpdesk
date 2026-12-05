@@ -19,6 +19,6 @@
   "context_length": 1024,
   "bf16": false,
   "fp16": false,
-  "free_disk_gb": 145.94,
+  "free_disk_gb": 145.93,
   "seed": 42
 }
