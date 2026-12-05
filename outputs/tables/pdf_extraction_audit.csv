@@ -1,0 +1,4 @@
+document_id,pdf_filename,pdf_pages,pages_with_text,empty_or_failed_pages,extraction_errors,raw_txt_path
+DOC001,rhel9_basic_system_settings.pdf,116,115,1,0,data\01_raw_text\DOC001.txt
+DOC002,rhel9_dnf_software_management.pdf,48,47,1,0,data\01_raw_text\DOC002.txt
+DOC003,rhel9_system_performance.pdf,369,368,1,0,data\01_raw_text\DOC003.txt

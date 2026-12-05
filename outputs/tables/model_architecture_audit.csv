@@ -1,0 +1,17 @@
+Architecture property,Value
+Model,HuggingFaceTB/SmolLM2-360M-Instruct
+Model class,LlamaForCausalLM
+Precision,float32
+Total parameters,361821120
+Trainable parameters,361821120
+Trainable percentage,100.0
+Decoder layers,32
+Attention heads,15
+Key-value heads,5
+Hidden size,960
+Head dimension,64
+Config vocabulary size,49152
+Tokenizer vocabulary size,49152
+LM-head output dimension,49152
+LM-head matches vocabulary,True
+Gradient checkpointing,True

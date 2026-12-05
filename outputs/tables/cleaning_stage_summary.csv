@@ -1,0 +1,5 @@
+stage,documents,pages,words,characters,pages_removed_from_previous_stage,words_removed_from_previous_stage
+Raw extracted pages,3,530,140753,895842,0,0
+After length filter,3,518,140526,894348,12,227
+After deduplication,3,518,140526,894348,0,0
+After English-document filter,3,518,140526,894348,0,0

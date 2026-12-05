@@ -1,0 +1,4 @@
+split_document_id,source_document_id,split,content_tokens,tokens_with_boundaries,starts_with_bos,ends_with_eos
+DOC001,DOC001,training,50349,50351,True,True
+DOC002,DOC002,evaluation,18461,18463,True,True
+DOC003,DOC003,training,191108,191110,True,True

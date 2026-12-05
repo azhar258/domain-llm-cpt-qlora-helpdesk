@@ -1,0 +1,16 @@
+Hyperparameter,Value,Justification
+Model,HuggingFaceTB/SmolLM2-360M-Instruct,Selected from configuration/hardware
+Context length,1024,Matches packed sequences
+Learning rate,2e-05,Conservative domain adaptation
+Epochs,1.0,Limits over-training
+Maximum steps,-1,-1 uses epoch count
+Per-device batch size,1,Memory-safe start
+Gradient accumulation,8,Larger effective batch
+Effective batch size,8,Batch × accumulation
+Warmup ratio,0.05,Reduces early instability
+Optimizer,adamw_torch,8-bit when available
+Gradient checkpointing,True,Reduces activation memory
+BF16,False,Hardware-gated
+FP16,False,CUDA fallback
+Training sequences,235,Packed train split
+Evaluation sequences,18,Held-out split

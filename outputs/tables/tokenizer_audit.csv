@@ -1,0 +1,14 @@
+Property,Value
+Tokenizer,HuggingFaceTB/SmolLM2-360M-Instruct
+Vocabulary size,49152
+BOS token,<|im_start|>
+BOS ID,1
+EOS token,<|im_end|>
+EOS ID,2
+PAD token,<|im_end|>
+PAD ID,2
+Model maximum length,8192
+Selected context length,1024
+Split units tokenized,3
+Total tokens with boundaries,259924
+Average split-unit length,86641.33

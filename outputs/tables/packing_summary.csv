@@ -1,0 +1,3 @@
+split,documents,tokens_before_packing,packed_sequences,tokens_in_full_sequences,discarded_remainder_tokens,token_utilisation_percent
+train,2,241461,235,240640,821,99.66
+evaluation,1,18463,18,18432,31,99.83

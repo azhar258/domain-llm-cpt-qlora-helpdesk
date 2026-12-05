@@ -1,0 +1,4 @@
+source_document_id,split_document_id,split,pages,minimum_source_page,maximum_source_page,strategy
+DOC001,DOC001,training,111,4,116,document_level
+DOC002,DOC002,evaluation,44,4,48,document_level
+DOC003,DOC003,training,363,4,369,document_level

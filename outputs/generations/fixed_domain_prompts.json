@@ -1,0 +1,17 @@
+[
+  {
+    "prompt_id": "DOMAIN_FACTUAL",
+    "question_type": "factual",
+    "prompt": "What information does journalctl provide when troubleshooting a Linux service?"
+  },
+  {
+    "prompt_id": "DOMAIN_PROCEDURAL",
+    "question_type": "procedural",
+    "prompt": "A Linux server reports 98% disk usage. Describe a safe sequence of checks an administrator should perform before deleting data."
+  },
+  {
+    "prompt_id": "DOMAIN_COMPARATIVE",
+    "question_type": "comparative",
+    "prompt": "Compare systemctl restart with systemctl reload, including when each action is appropriate."
+  }
+]

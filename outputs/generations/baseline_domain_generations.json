@@ -1,0 +1,26 @@
+[
+  {
+    "prompt_id": "DOMAIN_FACTUAL",
+    "question_type": "factual",
+    "prompt": "What information does journalctl provide when troubleshooting a Linux service?",
+    "model_stage": "base",
+    "response": "Journalctl provides information about the running services on your system. It displays the following information:\n\n- Service name: The name of the service being monitored.\n- Service status: The current status of the service, such as running, stopped, or running in the background.\n- Service logs: The location of the service's logs, which can be used to diagnose issues.\n- Service startup and shutdown: The time when the service was started and stopped.\n- Service memory usage: The amount of memory used by the service.\n- Service CPU usage: The amount of CPU time used by the service.\n- Service network connections: The number of network connections the service has.\n\nJournalctl can also be used to:\n\n- Check the status of a service\n- Monitor the service's logs\n- Find out when the service was started and stopped\n- Find",
+    "response_words": 140
+  },
+  {
+    "prompt_id": "DOMAIN_PROCEDURAL",
+    "question_type": "procedural",
+    "prompt": "A Linux server reports 98% disk usage. Describe a safe sequence of checks an administrator should perform before deleting data.",
+    "model_stage": "base",
+    "response": "1. Check the disk usage: Run the `df -h` command to see the current disk usage.\n2. Check the disk usage over time: Run the `df -h` command again after a few days or weeks to see if the disk usage has changed.\n3. Check the disk usage on a different drive: Run the `df -h` command on a different drive to see if the disk usage is the same.\n4. Check the disk usage on a different operating system: Run the `df -h` command on a different operating system to see if the disk usage is the same.\n5. Check the disk usage on a different partition: Run the `df -h` command on a different partition to see if the disk usage is the same.\n6. Check the disk usage on a different drive type: Run the `df -h`",
+    "response_words": 140
+  },
+  {
+    "prompt_id": "DOMAIN_COMPARATIVE",
+    "question_type": "comparative",
+    "prompt": "Compare systemctl restart with systemctl reload, including when each action is appropriate.",
+    "model_stage": "base",
+    "response": "Systemctl restart is used to stop and then start a service. It is typically used when you want to stop a service and then start it again.\n\nSystemctl reload is used to reload a service. It is typically used when you want to restart a service.\n\nSystemctl status is used to view the status of a service. It is typically used when you want to view the status of a service.\n\nSystemctl enable is used to enable a service. It is typically used when you want to enable a service.\n\nSystemctl disable is used to disable a service. It is typically used when you want to disable a service.\n\nSystemctl restart is not recommended. It is typically used when you want to stop a service and then start it again.\n\nSystemctl reload is not recommended. It is typically used when you want to restart a service.",
+    "response_words": 146
+  }
+]
