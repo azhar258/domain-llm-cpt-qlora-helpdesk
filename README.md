@@ -18,7 +18,7 @@ For every rubric item, complete five things:
 4. Interpret the result.
 5. Mark the rubric checklist only after verification.
 
-## Recommended execution order
+## Recommended execution orders
 
 1. Put legitimate source PDFs in `data/00_source_pdfs/`.
 2. Record every source in `data/source_manifest.csv`.
